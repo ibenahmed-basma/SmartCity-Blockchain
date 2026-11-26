@@ -1,0 +1,7 @@
+﻿issueId,issueType,location,description,reportDate,priority,reportedBy,assignedTo,status
+CITY-2026-001,StreetLight,Avenue Mohammed V,Streetlight not working,2026-11-19,High,Citizen01,UrbanTeam01,Reported
+CITY-2026-002,RoadDamage,Boulevard Pasteur,Nid de poule sur la voie publique,2026-11-18,Medium,Citizen02,,Reported
+CITY-2026-003,WaterLeak,Place du 9 Avril,Fuite d eau sur le trottoir,2026-11-17,Critical,Citizen03,WaterTeam01,Assigned
+CITY-2026-004,Waste,Quartier Iberia,Poubelles pleines depuis deux jours,2026-11-16,Low,Citizen04,,Reported
+CITY-2026-005,TrafficLight,Avenue Moulay Ismail,Feu de signalisation clignotant,2026-11-15,High,Citizen05,RoadTeam02,InProgress
+CITY-2026-006,StreetLight,Rue des Fleurs,Panne de lampe du parc,2026-11-14,Medium,Citizen06,UrbanTeam02,Resolved

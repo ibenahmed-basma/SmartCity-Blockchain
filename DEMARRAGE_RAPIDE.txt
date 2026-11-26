@@ -1,0 +1,32 @@
+SMART CITY & BLOCKCHAIN — DEMARRAGE RAPIDE
+
+1. Extraire le ZIP et ouvrir SmartCity-Blockchain dans VS Code.
+2. Vérifier Node.js : node -v   (Node 22 recommandé)
+3. Terminal 1 :
+   cd blockchain
+   npm install
+   npm run compile
+   npm test
+4. Terminal 2 (rester ouvert) :
+   cd blockchain
+   npm run node
+5. Terminal 3 :
+   cd blockchain
+   npm run deploy:local
+   → COPIER L'ADRESSE DU CONTRAT AFFICHEE
+6. Terminal 4 (rester ouvert) :
+   cd frontend
+   npm install
+   npm run dev
+7. Ouvrir http://127.0.0.1:5173/
+8. Configurer MetaMask : RPC http://127.0.0.1:8545 ; Chain ID 31337.
+9. Importer uniquement les clés fictives Hardhat affichées dans le terminal 2 :
+   Compte #0 = municipal ; Compte #1 = citoyen.
+10. Faire une déclaration, affecter une équipe, changer le statut,
+    consulter l'historique et importer donnees/urban_issues.xlsx.
+
+IMPORTANT : ne pas fermer les terminaux Hardhat node et Vite !
+IMPORTANT : si Hardhat node redémarre, redeployer via npm run deploy:local.
+IMPORTANT : donnees fictives exclusivement ; jamais de vraie clé privée.
+
+Toutes les explications se trouvent dans README.md.

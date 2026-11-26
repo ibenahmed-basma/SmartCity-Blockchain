@@ -1,0 +1,10 @@
+**/node_modules/
+**/dist/
+**/cache/
+**/artifacts/
+**/coverage/
+**/.env
+**/.env.*
+!**/.env.example
+blockchain/deployment.local.json
+.DS_Store
