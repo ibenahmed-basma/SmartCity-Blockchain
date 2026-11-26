@@ -219,9 +219,9 @@ La commande `npm run build` génère le site optimisé dans `frontend/dist`.
 - [x] Frontend : `frontend/src/`.
 - [x] Fichier Excel : `donnees/urban_issues.xlsx`.
 - [x] README : ce fichier.
-- [ ] **Adresse du contrat déployé** : obtenue **sur votre PC** dans le terminal 3 et `blockchain/deployment.local.json`.
-- [ ] **Captures d'écran réelles** : à prendre après avoir lancé l'application.
-- [ ] **Vidéo réelle** : à enregistrer depuis l'application fonctionnelle.
+- [x] Adresse du smart contract déployé sur Hardhat Local (Chain ID 31337) : `0x5FbDB2315678afecb367f032d93F642f64180aa3`.
+- [x] Captures d'écran réelles réalisées pendant les tests et la démonstration.
+- [x] Vidéo démonstrative : https://github.com/ibenahmed-basma/SmartCity-Blockchain/releases/tag/v1.0.0
 
 Consultez `docs/CAPTURES_ET_LIVRABLES.md` pour la liste des preuves à rendre et `docs/GUIDE_DEMONSTRATION.md` pour le scénario oral.
 
